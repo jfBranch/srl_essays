@@ -1,0 +1,17 @@
+% !TeX program = xelatex
+% !BIB program = biber
+\documentclass[12pt,letterpaper,oneside,titlepage,noraggedright,noadjustbib]{turabian-researchpaper}
+\input{config/options}
+\input{metadata}
+\input{config/preamble}
+\addbibresource{references.bib}
+
+\begin{document}
+\SRLmaketitle
+\ifSRLOutline
+  \SRLmakeoutline
+\fi
+\begin{SRLsinglepage}{bibliografia}
+  \printbibliography[heading=srlbibliography]
+\end{SRLsinglepage}
+\end{document}
