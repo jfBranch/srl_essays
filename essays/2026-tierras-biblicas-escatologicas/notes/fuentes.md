@@ -36,7 +36,7 @@ Conviene ampliar la consulta de los resúmenes y las fichas antes de dar por sat
 | Orden y clave de la ficha | Consulta y punto de entrada | Pregunta de lectura |
 | --- | --- | --- |
 | 1. `bruce1988` | **Texto**. F. F. Bruce, *Israel y las naciones*, 99, 102–103 y 195 n. 15. | ¿En qué momento pasa la narración de la reforma a una explicación del uso del nombre? |
-| 2. `gilmour2019` | **Resumen de la autora**. Rachelle Gilmour, [«Remembering the Future»](https://researchoutput.csu.edu.au/en/publications/remembering-the-future-the-topheth-as-dystopia-in-jeremiah-7-and-/), 64–78. | ¿Qué aporta el futuro cambio de nombre a la denuncia de Jerusalén? Prioridad alta para conseguir el artículo. |
+| 2. `gilmour2019` | **Texto completo obtenido el 29 de diciembre**. Rachelle Gilmour, [«Remembering the Future»](https://researchoutput.csu.edu.au/en/publications/remembering-the-future-the-topheth-as-dystopia-in-jeremiah-7-and-/), 64–78. | ¿Qué aporta el futuro cambio de nombre a la denuncia de Jerusalén? Véanse las pp. 70 y 73–77. |
 | 3. `gadot2022` | **Descripción e índice**. Yuval Gadot, ed., [*The Landfill of Early Roman Jerusalem*](https://www.eisenbrauns.org/books/titles/978-1-64602-215-1.html), caps. 1, 2 y 15. | ¿En qué margen del Cedrón, en qué estratos y durante qué período funcionó el depósito estudiado? |
 | 4. `runions2025` | **Texto**. Erin Runions, [«The Carceral Afterlives of Isaiah 66:24»](https://csbs-sceb.ca/wp-content/uploads/2025/12/2025CSBSBulletin.pdf), 24–25. | ¿Cómo se fueron añadiendo detalles al relato de los desechos y los criminales? Distinguir su historia de recepción de la investigación arqueológica. |
 | 5. `milikowsky1988` | **Texto**. Chaim Milikowsky, [«Which Gehenna?»](https://doi.org/10.1017/S0028688500020038), 238–241. [Copia de lectura](https://afkimel.wordpress.com/wp-content/uploads/2021/11/which-gehenna.pdf). | ¿Qué diferencia hay entre castigo tras la muerte y castigo tras el juicio? Su comparación central se ocupa de Mateo y Lucas. |
@@ -81,3 +81,6 @@ Las fichas localizadas difieren en título y año, de modo que se deja fuera del
 3. Identificar por separado la evidencia, la lectura del especialista y la deducción propia. Si solo se conoce una obra por otra, citar al intermediario o conseguir el original.
 4. Usar el sistema de notas y bibliografía de la plantilla. Por ejemplo, tras una paráfrasis ya cotejada de Bruce, `\autocite[99]{bruce1988}`. Para otra referencia al mismo autor, `\autocite[102-103]{bruce1988}`. Comprobar que la primera nota sea completa y las posteriores abreviadas.
 5. Revisar la [guía de escritura](../../../template/README.md) y la paginación. Con diez obras o más puede quedar ajustada la página de bibliografía. Comprobarla con el PDF real antes de la entrega.
+
+
+Nota: La [revisión del 29 de diciembre](lecturas-finales.md) identifica las obras más relevantes que pasaron al ensayo y documenta las consultas adicionales.
