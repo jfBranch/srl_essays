@@ -18,6 +18,7 @@ Ensayo argumentativo como trabajo final de la materia **«La tierra de la Biblia
 - En la bibliografía, los títulos de los artículos y de las fuentes en línea incorporan enlaces para conservar el doble espacio en una sola página.
 - Los archivos de lectura del curso y las fotografías permanecen fuera del repositorio.
 - [Introducción](sections/01-introduccion.tex)
+- [Argumentación](sections/02-argumentacion.tex)
 - Para el hebreo se incluye Noto Serif Hebrew Regular con su [licencia](fonts/OFL-NotoSerifHebrew.txt).
 - Para el griego y el cuerpo se usa MinionPro.
 - La pronunciación de las palabras en griego o hebreo es aproximada.
