@@ -8,7 +8,7 @@ Ensayo argumentativo como trabajo final de la materia **«La tierra de la Biblia
 | --- | --- |
 | Requisitos del proyecto | Máximo de 3600 palabras y mínimo de diez fuentes efectivamente citadas. |
 | Plantilla | Copia de [`main` en `777cb08`](https://github.com/jfBranch/srl_essays/tree/777cb08e4faf978637b5a4abc45395ca27e2dc76/template) con los recursos propios del ensayo. |
-| Estado de redacción | En progreso |
+| Estado de redacción | Finalizado |
 
 ## Lectura y revisión
 
