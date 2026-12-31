@@ -1,4 +1,4 @@
-# De Ben-hinom a la Gehena
+# Gehena: La tierra del juicio
 
 *La memoria geográfica del juicio divino en la enseñanza de Jesús*
 
