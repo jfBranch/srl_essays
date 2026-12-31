@@ -33,3 +33,10 @@
     {\SRLLoadLocalFont}{\SRLLoadSystemFont}%
 }{\SRLLoadSystemFont}
 \AtBeginDocument{\typeout{SRL-FONT: \SRLActualFont}}
+
+% Los fragmentos hebreos son breves y van aislados en párrafos en español.
+% El griego politónico se compone con Minion Pro.
+\newfontfamily\HebrewFont{NotoSerifHebrew-Regular.ttf}[
+  Path=fonts/,Script=Hebrew,Scale=0.95]
+\TeXXeTstate=1
+\newcommand{\hebrew}[1]{\mbox{\beginR\HebrewFont #1\endR}}
